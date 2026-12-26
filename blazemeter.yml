@@ -1,0 +1,14 @@
+execution:
+  - executor: playwright
+    scenario: flight_booking
+    concurrency: 2
+    iterations: 3
+
+settings:
+  env:
+    BASE_URL: https://blazedemo.com/
+
+scenarios:
+  flight_booking:
+    script: flight-booking.spec.ts
+    browser: chromium
